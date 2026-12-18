@@ -15,8 +15,8 @@
 ---
 
 ![Global GDP Explorer — Executive Overview](docs/screenshots/overview.png)
-*Main dashboard overview displaying global KPI cards, World GDP trajectory, top economies, and interactive sidebar controls.*
 
+*Main dashboard overview displaying global KPI cards, World GDP trajectory, top economies, and interactive sidebar controls.*
 ---
 
 ## Table of Contents
