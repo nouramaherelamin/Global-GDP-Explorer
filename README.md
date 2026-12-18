@@ -92,27 +92,43 @@ Additional global capabilities include **Presentation Mode** (hides the sidebar,
 
 ## Application Screenshots
 
-All screenshots below are captured directly from the live running Streamlit application (`1960–2022`, focus year `2022`).
+<p align="center">
+  <strong>Interactive World Map</strong><br/>
+  <sub>Global GDP distribution and metric exploration</sub>
+</p>
 
-### Interactive World Map
-![World Map — GDP Choropleth](docs/screenshots/world-map.png)
-*Natural Earth choropleth mapping log-scaled GDP across individual economies in 2022, with metric switching and explicit exclusion of World Bank aggregates.*
+<p align="center">
+  <img src="docs/screenshots/world-map.png"
+       width="100%"
+       alt="Interactive World GDP Map"/>
+</p>
 
-### Global Economy & Concentration Analysis
-![Global Economy — Concentration](docs/screenshots/global-economy.png)
-*Global output concentration in 2022 showing Top 5 (55.10%), Top 10 (67.38%), Top 20 (80.71%), the 4 economies accounting for half of world GDP, HHI (1,072), and Gini coefficient (0.871).*
-
-### Growth Analysis & Volatility
-![Growth Analysis — CAGR and Volatility](docs/screenshots/growth-analysis.png)
-*Long-run CAGR and growth-volatility leaderboards filtered by minimum observed years, paired with the Growth vs. Volatility scatter plot.*
-
-### Multi-Country Comparison
-![Country Comparison — GDP Over Time](docs/screenshots/country-comparison.png)
-*Side-by-side GDP trajectories for United States, China, Germany, Japan, and India with switchable Absolute, Indexed, and World Share views.*
-
-### Data Quality & Integrity Audit
-![Data Quality — Coverage and Integrity Checks](docs/screenshots/data-quality.png)
-*Dedicated data quality audit separating the 217 countries/territories from the 49 World Bank aggregates, surfacing missing values, complete series (86), internal gaps (15), and zero duplicate/negative/zero anomalies.*
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Global Economy & Concentration</strong><br/>
+      <sub>Global output distribution and inequality metrics</sub><br/><br/>
+      <img src="docs/screenshots/global-economy.png" width="100%"/>
+    </td>
+    <td width="50%" align="center">
+      <strong>Growth Analysis & Volatility</strong><br/>
+      <sub>Long-run growth and volatility patterns</sub><br/><br/>
+      <img src="docs/screenshots/growth-analysis.png" width="100%"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Multi-Country Comparison</strong><br/>
+      <sub>GDP trajectories across selected economies</sub><br/><br/>
+      <img src="docs/screenshots/country-comparison.png" width="100%"/>
+    </td>
+    <td width="50%" align="center">
+      <strong>Data Quality & Integrity Audit</strong><br/>
+      <sub>Coverage, completeness, and validation checks</sub><br/><br/>
+      <img src="docs/screenshots/data-quality.png" width="100%"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
