@@ -348,14 +348,19 @@ The following items are planned ideas, not currently implemented:
 ---
 
 ## Author & Contact
-<div align="center">
-    
-**Noura Maher Elamin**
-    
-[!LinkedIn (https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nouramaherelamin/)
-[!GitHub (https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nouramaherelamin)
 
----
+<div align="center">
+
+  **Noura Maher Elamin**
+
+  <a href="https://www.linkedin.com/in/nouramaherelamin/">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/nouramaherelamin">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+
+</div>
 
 ## Data Source & License
 
